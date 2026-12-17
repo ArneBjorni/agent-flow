@@ -171,3 +171,9 @@ paths, tool calls, user info, and environment variables are never sent.
 Apache 2.0 — see [LICENSE](LICENSE) for details.
 
 The name "Agent Flow" and associated logos are trademarks of Simon Patole. See [TRADEMARK.md](TRADEMARK.md) for usage guidelines.
+
+
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+Released under MIT.
+If this helps you, drop a ⭐.
