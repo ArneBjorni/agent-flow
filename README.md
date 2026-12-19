@@ -177,3 +177,23 @@ The name "Agent Flow" and associated logos are trademarks of Simon Patole. See [
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 Released under MIT.
 If this helps you, drop a ⭐.
+
+
+## Rate Limiting
+
+Public API endpoints enforce rate limits:
+
+| Plan | Rate Limit | Burst |
+|------|-----------|-------|
+| Free | 60 req/min | 10 |
+| Pro | 1000 req/min | 50 |
+| Enterprise | Custom | Custom |
+
+### Response Headers
+```
+X-RateLimit-Limit: 60
+X-RateLimit-Remaining: 47
+X-RateLimit-Reset: 1705000000
+```
+
+HTTP 429 returned when exceeded. Retry-After header indicates cooldown.
